@@ -15,26 +15,7 @@ const MODELS = [
 	},
 
 	{ id: "gemma-3-27b-it", name: "Gemma 3 27b It", provider: "Google" },
-	{
-		id: "gemini-3-pro-preview",
-		name: "Gemini 3 Pro Preview",
-		provider: "Google",
-	},
-	{
-		id: "gemini-3-flash-preview",
-		name: "Gemini 3 Flash Preview",
-		provider: "Google",
-	},
-	{
-		id: "gemini-3.1-pro-preview",
-		name: "Gemini 3.1 Pro Preview",
-		provider: "Google",
-	},
-	{
-		id: "gemini-3.1-flash-lite-preview",
-		name: "Gemini 3.1 Flash Lite Preview",
-		provider: "Google",
-	},
+
 	{ id: "gemini-3.5-flash", name: "Gemini 3.5 Flash", provider: "Google" },
 	{ id: "gemini-3-flash", name: "Gemini 3 Flash", provider: "Google" },
 	{ id: "claude-sonnet-4-6", name: "Claude Sonnet 4 6", provider: "Anthropic" },
